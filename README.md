@@ -8,12 +8,6 @@ I'm a JVM specialist focused on profiling technology, working on the SapMachine 
 
 ---
 
-### 🎤 Upcoming talks
-
-- **Dec 7** · You Are Running the Wrong Tests First · [Frankfurter IT-Tage](https://www.ittage.informatik-aktuell.de) · Frankfurt, Germany
-
----
-
 ### 📝 Recent posts
 
 - Sep 14 — [Java 27 is only boring on the surface.](https://mostlynerdless.de/blog/2026/09/15/java-27-is-only-boring-on-the-surface/)
